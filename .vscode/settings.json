@@ -1,0 +1,5 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "chat.disableAIFeatures": true,
+    "debug.disassemblyView.showSourceCode": false
+}
